@@ -1,0 +1,125 @@
+# USDT in the Philippines: networks, fees and scam signs, checked against official pages
+
+Each fact below quotes the official page it comes from: Tether, the Tron developer docs and the Coins.ph help center. Latest check: 2026-12-05. Pages change, so open the source before you rely on a fact.
+
+No signals, no price calls, no investment advice. We never DM first and never ask for your seed phrase or login code: anyone who does is a scammer.
+
+New checks and scam alerts in our Telegram channel: [USDT Philippines Guide](https://t.me/usdt_ph_guide)
+
+## What the official pages say
+
+### USDT runs on many blockchains
+
+Tether issues USDT on several blockchains, including Tron (TRC20), Ethereum (ERC20), Solana and TON. Same coin, different roads: the network you pick when sending must match the one the receiver supports.
+
+- **Official page:** [https://tether.to/en/supported-protocols/](https://tether.to/en/supported-protocols/)
+- **The page says:** “TETHER tokens exist on multiple blockchains” / “TRC20 Token via Tron Blockchain” / “ERC20 Token via Ethereum Blockchain” / “Solana Token via Solana Blockchain” / “Ton Jetton via Ton Blockchain”
+- **Checked:** 2026-12-05
+
+### Wrong network = money at risk
+
+Coins.ph warns that sending a token over a network it does not support can fail or be lost for good, and that funds sent as unsupported tokens cannot be recovered.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/16825824904473-Supported-Tokens-and-Networks-on-Coins-ph](https://support.coins.ph/hc/en-us/articles/16825824904473-Supported-Tokens-and-Networks-on-Coins-ph)
+- **The page says:** “Sending unsupported tokens or using an unsupported network may result in failed transactions or permanent loss of funds.” / “Sending unsupported tokens will result in loss of funds as they cannot be recovered.”
+- **Checked:** 2026-12-05
+
+### What a Tron (TRC20) address looks like
+
+A Tron wallet address as shown in wallets is 34 characters long and starts with the letter T.
+
+- **Official page:** [https://developers.tron.network/docs/account](https://developers.tron.network/docs/account)
+- **The page says:** “Base58Check — 34 characters starting with T”
+- **Checked:** 2026-12-05
+
+### No undo button
+
+Coins.ph: once a crypto transaction is sent it is irreversible, and transactions cannot be cancelled once confirmed. Check the address and the network before you tap Confirm.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/900005937126-How-to-Send-Crypto-from-your-Coins-Wallet](https://support.coins.ph/hc/en-us/articles/900005937126-How-to-Send-Crypto-from-your-Coins-Wallet)
+- **The page says:** “Once a transaction is sent, it is irreversible.” / “No, transactions in general are irreversible once confirmed.”
+- **Checked:** 2026-12-05
+
+### Sending out of Coins.ph: the network fee
+
+Sending crypto from Coins.ph to an outside wallet costs a network fee, shown under Network Fee before you confirm. The fee goes to the blockchain network, not to Coins.ph, and it is not refundable once processed. Receiving crypto into Coins.ph has no fee.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/23379338266649-How-are-cryptocurrency-withdrawal-fees-calculated](https://support.coins.ph/hc/en-us/articles/23379338266649-How-are-cryptocurrency-withdrawal-fees-calculated)
+- **The page says:** “The current cost of these fees are shown on the withdrawal page before you decide to push through with your withdrawals, under the Network Fee section.” / “These fees go directly to the blockchain network, not to Coins.ph.” / “There are no fees to receive cryptocurrency in your Coins.ph wallet.” / “No, blockchain transaction fees are non-refundable once a transaction is processed.”
+- **Checked:** 2026-12-05
+
+### Coins.ph to Coins.ph is free
+
+Transfers between Coins.ph accounts are free and processed immediately; you send by the receiver's registered email or mobile number.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/900005937126-How-to-Send-Crypto-from-your-Coins-Wallet](https://support.coins.ph/hc/en-us/articles/900005937126-How-to-Send-Crypto-from-your-Coins-Wallet)
+- **The page says:** “Transfers between Coins.ph accounts are free.” / “Transfers between Coins.ph accounts are processed immediately” / “input the registered email address or mobile number of the recipient”
+- **Checked:** 2026-12-05
+
+### Promises of quick gains
+
+Coins.ph, which says it is licensed by the BSP as a Virtual Asset Service Provider, tells users to be wary of investment opportunities offering quick gains or rewards and to deal only with properly registered businesses.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/900006013306-What-are-the-risks-involved-in-using-cryptocurrencies](https://support.coins.ph/hc/en-us/articles/900006013306-What-are-the-risks-involved-in-using-cryptocurrencies)
+- **The page says:** “Being licensed and regulated by the BSP as a Virtual Asset Service Provider (VASP)” / “Be wary of investment opportunities offering quick gains or rewards and ensure that entities you are dealing with are properly registered businesses.”
+- **Checked:** 2026-12-05
+
+### Losses are on you
+
+Coins.ph lists price volatility as a key crypto risk and says there is no legal protection available for users in such cases. All crypto transactions are final.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/900006013306-What-are-the-risks-involved-in-using-cryptocurrencies](https://support.coins.ph/hc/en-us/articles/900006013306-What-are-the-risks-involved-in-using-cryptocurrencies)
+- **The page says:** “Users trading, investing, and/or accepting VAs bear the risk of loss. There is no legal protection available for VA users in such cases.” / “all transactions are deemed final and irreversible”
+- **Checked:** 2026-12-05
+
+### Sending USDT on Tron burns TRX unless you have Energy
+
+On Tron, a TRC-20 token such as USDT is a smart contract, and every smart contract call consumes Energy on top of Bandwidth. Energy has no free quota: without staked or delegated TRX, the network burns TRX from the sender's wallet to pay. In a wallet you control, keep some TRX next to your USDT or the send can fail.
+
+- **Official page:** [https://developers.tron.network/docs/resource-model](https://developers.tron.network/docs/resource-model)
+- **Also:** [https://developers.tron.network/docs/trc20](https://developers.tron.network/docs/trc20)
+- **The page says:** “Any smart contract implementing the required functions and events qualifies as a TRC-20 token” / “Smart contract calls additionally consume Energy.” / “Energy has no free quota — accounts must either stake (or receive delegated) TRX to obtain it, or rely on the TRX-burn fallback.”
+- **Checked:** 2026-12-05
+
+### Plain TRX sends can be free
+
+Each activated Tron account gets 600 free Bandwidth, refilled gradually over 24 hours. A plain TRX transfer only needs Bandwidth, so small TRX sends often cost nothing; USDT sends also need Energy, which is never free.
+
+- **Official page:** [https://developers.tron.network/docs/resource-model](https://developers.tron.network/docs/resource-model)
+- **The page says:** “each activated account receives an allowance of 600 free Bandwidth. After use, the available allowance replenishes gradually over 24 hours and can be used again.” / “Energy has no free quota”
+- **Checked:** 2026-12-05
+
+### First send to a brand-new Tron address
+
+Sending TRX to a Tron address that has never been used activates it, and the sender pays an account creation fee, currently 1 TRX on Mainnet.
+
+- **Official page:** [https://developers.tron.network/docs/account](https://developers.tron.network/docs/account)
+- **The page says:** “Send any amount of TRX or a TRC-10 token from an existing account to the new address” / “The sender pays the account creation fee, currently 1 TRX on Mainnet.”
+- **Checked:** 2026-12-05
+
+### Real USDT on Tron has one contract address
+
+Tether lists one contract for USDT on Tron: TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t. Anyone can create a token called "USDT"; if a token in your wallet comes from any other contract, it is not Tether's USDT, whatever its name or logo says.
+
+- **Official page:** [https://tether.to/en/supported-protocols/](https://tether.to/en/supported-protocols/)
+- **The page says:** “USD₮ contract address: https://tronscan.org/\#/token20/TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t”
+- **Checked:** 2026-12-05
+
+### Nobody legit asks for your codes
+
+Coins.ph says it and its employees will never ask for your password or OTP codes by email, text or call, and that your login details and verification codes should never be shared with anyone. The same goes for a wallet's seed phrase: whoever has it controls the wallet.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/360000221102-How-to-spot-phishing-emails](https://support.coins.ph/hc/en-us/articles/360000221102-How-to-spot-phishing-emails)
+- **Also:** [https://support.coins.ph/hc/en-us/articles/202408060](https://support.coins.ph/hc/en-us/articles/202408060)
+- **The page says:** “Coins.ph and its employees will NEVER ask for your password, OTP codes, and other personal information through email, text, or call.” / “should never be shared with anyone under any circumstances”
+- **Checked:** 2026-12-05
+
+### Treat a send like handing over cash
+
+Coins.ph tells users to treat online transactions like cash payments and not to send money to someone they do not know or trust; it cannot revert a payment and return the funds.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/215996477](https://support.coins.ph/hc/en-us/articles/215996477)
+- **The page says:** “Treat online transactions like cash payments. Do not send money to someone you do not know or trust.” / “We will not be able to revert the payment and return your funds since it works like virtual cash.”
+- **Checked:** 2026-12-05
+
+Questions and corrections: [join the channel](https://t.me/usdt_ph_guide)
