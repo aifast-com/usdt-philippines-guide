@@ -1,6 +1,6 @@
 # USDT in the Philippines: networks, fees and scam signs, checked against official pages
 
-Each fact below quotes the official page it comes from: Tether, the Tron developer docs and the Coins.ph help center. Latest check: 2026-12-05. Pages change, so open the source before you rely on a fact.
+Each fact below quotes the official page it comes from: Tether, the Tron developer docs and the Coins.ph help center. Latest check: 2026-12-07. Pages change, so open the source before you rely on a fact.
 
 No signals, no price calls, no investment advice. We never DM first and never ask for your seed phrase or login code: anyone who does is a scammer.
 
@@ -121,5 +121,13 @@ Coins.ph tells users to treat online transactions like cash payments and not to 
 - **Official page:** [https://support.coins.ph/hc/en-us/articles/215996477](https://support.coins.ph/hc/en-us/articles/215996477)
 - **The page says:** “Treat online transactions like cash payments. Do not send money to someone you do not know or trust.” / “We will not be able to revert the payment and return your funds since it works like virtual cash.”
 - **Checked:** 2026-12-05
+
+### Fake "task" jobs paid in USDT
+
+Coins.ph warns about easy work-from-home offers (liking videos, rating products) that arrive through Viber, Telegram or social media. The first payouts come fast, often in USDT; then the "employer" asks for deposits to unlock bigger tasks, and the promised earnings can never be withdrawn. A real job pays you; it never asks you to pay to keep working.
+
+- **Official page:** [https://www.coins.ph/en-ph/blog/user-advisory-coins-ph-urges-vigilance-against-fraudulent-schemes-as-yearly-scam-losses-for-filipinos-reach-billions](https://www.coins.ph/en-ph/blog/user-advisory-coins-ph-urges-vigilance-against-fraudulent-schemes-as-yearly-scam-losses-for-filipinos-reach-billions)
+- **The page says:** “such as liking videos or rating products, arrive through Viber, Telegram or social media” / “often in the stablecoin USDT” / “asks for deposits to unlock bigger tasks” / “the promised earnings can never be withdrawn” / “A real job pays you; it never asks you to pay to keep working.”
+- **Checked:** 2026-12-07
 
 Questions and corrections: [join the channel](https://t.me/usdt_ph_guide)
