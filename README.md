@@ -130,4 +130,36 @@ Coins.ph warns about easy work-from-home offers (liking videos, rating products)
 - **The page says:** “such as liking videos or rating products, arrive through Viber, Telegram or social media” / “often in the stablecoin USDT” / “asks for deposits to unlock bigger tasks” / “the promised earnings can never be withdrawn” / “A real job pays you; it never asks you to pay to keep working.”
 - **Checked:** 2026-12-07
 
+### Fake Coins.ph representatives
+
+Coins.ph says its official representatives do not use personal accounts and will never ask you to pay to a personal account. Official Coins.ph links start with https://coins.ph/ or https://pro.coins.ph/, and its emails come from addresses ending in @coins.ph.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/4540118969625-How-to-spot-fake-Coins-ph-representatives](https://support.coins.ph/hc/en-us/articles/4540118969625-How-to-spot-fake-Coins-ph-representatives)
+- **The page says:** “Official representatives do not use personal accounts.” / “Legitimate representatives will never ask you to pay to a personal account.” / “Official Coins.ph URLs should start with "https://coins.ph/" or "https://pro.coins.ph/".” / “Ensure emails come from addresses ending in "@coins.ph".”
+- **Checked:** 2026-12-07
+
+### "Guaranteed" returns are a Ponzi sign
+
+Coins.ph warns that Ponzi schemes generally offer high "guaranteed" returns of 20% or more per week or per month, and that all investments carry some risk. Before investing, ask for the BIR registration and SEC secondary license of whoever collects the money; payments to an individual instead of a business account are a red flag.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/900001974003-How-to-spot-an-investment-scheme](https://support.coins.ph/hc/en-us/articles/900001974003-How-to-spot-an-investment-scheme)
+- **The page says:** “Ponzi schemes generally offer high "guaranteed" returns of 20% or more per week or per month.” / “All investments carry a certain level of risk” / “ask for their BIR registration and SEC secondary license” / “Payments are made to individuals instead of business accounts”
+- **Checked:** 2026-12-07
+
+### Cloud mining contracts need SEC registration
+
+The Securities and Exchange Commission (SEC) has concluded that cloud mining contracts are securities and investment contracts, so firms offering them need proper registration with the SEC. Coins.ph says it does not endorse and is not affiliated with such products.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/360000042901-Are-cloud-mining-contracts-safe](https://support.coins.ph/hc/en-us/articles/360000042901-Are-cloud-mining-contracts-safe)
+- **The page says:** “concluding that they are securities and investment contracts” / “firms offering such contracts require proper registration with the SEC” / “Coins.ph does not endorse or is affiliated in any way with such activities or products”
+- **Checked:** 2026-12-07
+
+### Where to report a crypto scam
+
+Coins.ph asks scam victims to report through the Coins app or its contact form with screenshots, or by calling its helpline 882-26467 (882-COINS), and says it gives an update within 2 business days. For legal action, report to the PNP Anti-Cybercrime Group or the NBI Cybercrime Division.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/115000045622-Reporting-scam-or-fraudulent-activity](https://support.coins.ph/hc/en-us/articles/115000045622-Reporting-scam-or-fraudulent-activity)
+- **The page says:** “Message us immediately through the Coins app or fill out our contact form” / “You can also call us at our helpline: 882-26467 (882-COINS).” / “giving you an update within 2 business days” / “PNP Anti-Cybercrime Group” / “NBI Cybercrime Division”
+- **Checked:** 2026-12-07
+
 Questions and corrections: [join the channel](https://t.me/usdt_ph_guide)
