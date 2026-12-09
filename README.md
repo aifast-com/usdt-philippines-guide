@@ -1,6 +1,6 @@
 # USDT in the Philippines: networks, fees and scam signs, checked against official pages
 
-Each fact below quotes the official page it comes from: Tether, the Tron developer docs and the Coins.ph help center. Latest check: 2026-12-07. Pages change, so open the source before you rely on a fact.
+Each fact below quotes the official page it comes from: Tether, the Tron developer docs and the Coins.ph help center. Latest check: 2026-12-09. Pages change, so open the source before you rely on a fact.
 
 No signals, no price calls, no investment advice. We never DM first and never ask for your seed phrase or login code: anyone who does is a scammer.
 
@@ -42,11 +42,13 @@ Coins.ph: once a crypto transaction is sent it is irreversible, and transactions
 
 ### Sending out of Coins.ph: the network fee
 
-Sending crypto from Coins.ph to an outside wallet costs a network fee, shown under Network Fee before you confirm. The fee goes to the blockchain network, not to Coins.ph, and it is not refundable once processed. Receiving crypto into Coins.ph has no fee.
+Sending crypto out of Coins.ph costs a network fee, shown under Network Fee before you confirm. The fee goes to the blockchain network, not to Coins.ph, and it is not refundable once processed. Receiving crypto into Coins.ph has no fee.
 
 - **Official page:** [https://support.coins.ph/hc/en-us/articles/23379338266649-How-are-cryptocurrency-withdrawal-fees-calculated](https://support.coins.ph/hc/en-us/articles/23379338266649-How-are-cryptocurrency-withdrawal-fees-calculated)
-- **The page says:** “The current cost of these fees are shown on the withdrawal page before you decide to push through with your withdrawals, under the Network Fee section.” / “These fees go directly to the blockchain network, not to Coins.ph.” / “There are no fees to receive cryptocurrency in your Coins.ph wallet.” / “No, blockchain transaction fees are non-refundable once a transaction is processed.”
-- **Checked:** 2026-12-05
+- **Also:** [https://www.coins.ph/en-ph/blog/official-statement-coins-ph-updates-crypto-transfer-policies-to-implement-bsp-travel-rule-regulations](https://www.coins.ph/en-ph/blog/official-statement-coins-ph-updates-crypto-transfer-policies-to-implement-bsp-travel-rule-regulations)
+- **Also:** [https://www.coins.ph/en-ph/blog/keeping-your-crypto-safe-clear-a-quick-guide-to-our-updated-transfer-rules](https://www.coins.ph/en-ph/blog/keeping-your-crypto-safe-clear-a-quick-guide-to-our-updated-transfer-rules)
+- **The page says:** “The current cost of these fees are shown on the withdrawal page before you decide to push through with your withdrawals, under the Network Fee section.” / “These fees go directly to the blockchain network, not to Coins.ph.” / “There are no fees to receive cryptocurrency in your Coins.ph wallet.” / “No, blockchain transaction fees are non-refundable once a transaction is processed.” / “on-chain transfers are now exclusively supported between Coins.ph and accounts held at other regulated exchanges.” / “effective November 19, 2026.” / “Why are transfers with self-custody wallets currently paused on Coins.ph?”
+- **Checked:** 2026-12-09
 
 ### Coins.ph to Coins.ph is free
 
@@ -55,6 +57,15 @@ Transfers between Coins.ph accounts are free and processed immediately; you send
 - **Official page:** [https://support.coins.ph/hc/en-us/articles/900005937126-How-to-Send-Crypto-from-your-Coins-Wallet](https://support.coins.ph/hc/en-us/articles/900005937126-How-to-Send-Crypto-from-your-Coins-Wallet)
 - **The page says:** “Transfers between Coins.ph accounts are free.” / “Transfers between Coins.ph accounts are processed immediately” / “input the registered email address or mobile number of the recipient”
 - **Checked:** 2026-12-05
+
+### Coins.ph now sends crypto only to other regulated exchanges
+
+Since November 19, 2026, Coins.ph supports on-chain crypto deposits and withdrawals only between Coins.ph and accounts held at other regulated exchanges; transfers with self-custody (unhosted) wallets are paused, with no timeline yet to re-enable them. Coins.ph says the BSP does not ban unhosted wallets: the pause is its own risk-based decision under the BSP Travel Rule, which requires sender and recipient details for crypto transfers. Before a withdrawal, check that the receiving address belongs to a supported exchange; when you receive a deposit, complete the in-app Travel Rule verification form.
+
+- **Official page:** [https://www.coins.ph/en-ph/blog/official-statement-coins-ph-updates-crypto-transfer-policies-to-implement-bsp-travel-rule-regulations](https://www.coins.ph/en-ph/blog/official-statement-coins-ph-updates-crypto-transfer-policies-to-implement-bsp-travel-rule-regulations)
+- **Also:** [https://www.coins.ph/en-ph/blog/keeping-your-crypto-safe-clear-a-quick-guide-to-our-updated-transfer-rules](https://www.coins.ph/en-ph/blog/keeping-your-crypto-safe-clear-a-quick-guide-to-our-updated-transfer-rules)
+- **The page says:** “Coins.ph has updated protocols for on-chain cryptocurrency deposits and withdrawals effective November 19, 2026.” / “on-chain transfers are now exclusively supported between Coins.ph and accounts held at other regulated exchanges.” / “VASPs are required to obtain and transmit originator and beneficiary information for all cryptocurrency transfers” / “verify that receiving addresses belong to supported exchanges before initiating withdrawals” / “promptly complete the in-app Travel Rule verification form when receiving deposits.” / “No, the BSP does not ban or prohibit transfers involving unhosted wallets.” / “Pausing transfers with unhosted wallets is a risk-based decision by Coins.ph” / “We have not set a timeline for re-enabling self-custody wallet transfers right now.”
+- **Checked:** 2026-12-09
 
 ### Promises of quick gains
 
