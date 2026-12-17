@@ -4,6 +4,11 @@ Each fact below quotes the official page it comes from: Tether, the Tron develop
 
 No signals, no price calls, no investment advice. We never DM first and never ask for your seed phrase or login code: anyone who does is a scammer.
 
+## What this page checks
+
+- Each fact below is checked four ways before it is published: the official page it comes from, the page's own words quoted verbatim, the date we read it, and whether the send is reversible on the chain.
+- Contract addresses and address formats are quoted from Tether's and Tron's own documentation; open the source before you send.
+
 New checks and scam alerts in our Telegram channel: [USDT Philippines Guide](https://t.me/usdt_ph_guide)
 
 ## What the official pages say
