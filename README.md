@@ -1,6 +1,6 @@
 # USDT in the Philippines: networks, fees and scam signs, checked against official pages
 
-Each fact below quotes the official page it comes from: Tether, the Tron developer docs and the Coins.ph help center. Latest check: 2026-12-13. Pages change, so open the source before you rely on a fact.
+Each fact below quotes the official page it comes from: Tether, the Tron developer docs and the Coins.ph help center. Latest check: 2026-12-17. Pages change, so open the source before you rely on a fact.
 
 No signals, no price calls, no investment advice. We never DM first and never ask for your seed phrase or login code: anyone who does is a scammer.
 
@@ -107,11 +107,11 @@ Each activated Tron account gets 600 free Bandwidth, refilled gradually over 24 
 
 ### First send to a brand-new Tron address
 
-Sending TRX to a Tron address that has never been used activates it, and the sender pays an account creation fee, currently 1 TRX on Mainnet.
+Sending TRX to a Tron address that has never been used activates it: transfer TRX or a TRC-10 token from an existing account, and on Mainnet the sender pays an account creation fee of 1 TRX.
 
 - **Official page:** [https://developers.tron.network/docs/account](https://developers.tron.network/docs/account)
-- **The page says:** “Send any amount of TRX or a TRC-10 token from an existing account to the new address” / “The sender pays the account creation fee, currently 1 TRX on Mainnet.”
-- **Checked:** 2026-12-13
+- **The page says:** “There are two activation paths: Standard activation — Transfer TRX or TRC-10 tokens from an existing account to the new address, or call wallet/createaccount.” / “On Mainnet, the sender pays an account creation fee of 1 TRX. Standard activation cannot use free Bandwidth.”
+- **Checked:** 2026-12-17
 
 ### Real USDT on Tron has one contract address
 
@@ -185,5 +185,85 @@ Sui Foundation announced on December 8, 2026 that SUI and Sui Dollar (USDsui) ar
 - **Official page:** [https://www.sui.io/blog/sui-x-gcash](https://www.sui.io/blog/sui-x-gcash)
 - **The page says:** “December 8, 2026” / “SUI and Sui Dollar (USDsui) are now listed on GCrypto within GCash” / “SUI, USDsui, and USDC on Sui to GCrypto” / “Sui Dollar (USDsui) is a dollar-denominated stablecoin built on Sui” / “Sui's design supports gas-free stablecoin transfers” / “convert USDsui to Philippine Peso via GCrypto” / “GCash's crypto infrastructure operates under a BSP-licensed framework through the Philippine Digital Asset Exchange (PDAX)”
 - **Checked:** 2026-12-13
+
+### Coins.ph withdrawal fees: outbound only, dynamic, non-refundable
+
+Coins.ph shows the network fee on the withdrawal page before you confirm, and fees vary per token and network. Fees only apply when sending to an external wallet — receiving crypto is free — and blockchain fees are non-refundable once a transaction is processed.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/23379338266649-How-are-cryptocurrency-withdrawal-fees-calculated](https://support.coins.ph/hc/en-us/articles/23379338266649-How-are-cryptocurrency-withdrawal-fees-calculated)
+- **The page says:** “The current cost of these fees are shown on the withdrawal page before you decide to push through with your withdrawals, under the Network Fee section.” / “Withdrawal fees vary per token and network selected.” / “Fees only apply when sending funds from your Coins.ph wallet to an external wallet. There are no fees to receive cryptocurrency in your Coins.ph wallet.” / “No, blockchain transaction fees are non-refundable once a transaction is processed.”
+- **Checked:** 2026-12-17
+
+### Unsupported token on Coins.ph = unrecoverable loss
+
+Coins.ph only credits tokens sent on supported networks. Sending unsupported tokens or using an unsupported network can mean failed transactions or permanent loss of funds — the unsupported token is not recovered.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/16825824904473-Supported-Tokens-and-Networks-on-Coins-ph](https://support.coins.ph/hc/en-us/articles/16825824904473-Supported-Tokens-and-Networks-on-Coins-ph)
+- **The page says:** “Sending unsupported tokens or using an unsupported network may result in failed transactions or permanent loss of funds.” / “Sending unsupported tokens will result in loss of funds as they cannot be recovered. Always check the supported tokens list before proceeding.”
+- **Checked:** 2026-12-17
+
+### Coins.ph limits by verification level
+
+Coins.ph caps transactions by verification level. ID + selfie verified: daily deposit and withdrawal ₱1,000,000, monthly ₱30,000,000. Enhanced (source of income) verified: daily ₱3,000,000, monthly ₱90,000,000. Basic accounts get no standard withdrawals and only introductory spending limits (₱10,000 daily / ₱100,000 monthly) for Pay Bills, Buy Load and QRPH (P2M) payments.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/40847603237657-Coins-ph-Verification-and-Transaction-Limits](https://support.coins.ph/hc/en-us/articles/40847603237657-Coins-ph-Verification-and-Transaction-Limits)
+- **The page says:** “Identity Verified ID & Selfie Verified ₱1,000,000 ₱30,000,000 Enhanced Verified Source of Income Verified ₱3,000,000 ₱90,000,000” / “Basic accounts may use introductory spending limits up to ₱10,000 Daily / ₱100,000 Monthly exclusively for Pay Bills, Buy Load, and QRPH (P2M) payments.” / “Standard withdrawals are strictly unavailable for Basic accounts.” / “Each P2P transaction has a limit of P20,000.”
+- **Checked:** 2026-12-17
+
+### Coins.ph daily limits refresh at 08:00 AM
+
+Coins.ph refreshes daily transaction limits by 08:00:00 AM the day after the transaction; monthly limits refresh at the start of the next month. Use the Account Limits tab in the app to see what is left — or upgrade your verification level instead of waiting.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/360000020922-How-are-daily-or-monthly-Transaction-Limits-tracked](https://support.coins.ph/hc/en-us/articles/360000020922-How-are-daily-or-monthly-Transaction-Limits-tracked)
+- **The page says:** “Daily limit - refreshes by 08:00:00 AM the day after making a transaction Monthly limit - refreshes by the start of the next month from making a transaction” / “You'll be unable to complete additional transactions until limits refresh or you increase your account verification level.”
+- **Checked:** 2026-12-17
+
+### Coins.ph delists 23 tokens this December
+
+Coins.ph is delisting 23 tokens: deposits suspended December 3, 2026, convert-sell and spot trading suspended December 10, 2026, withdrawals close December 17, 2026 (all 3:00 PM PHT). Leftover convertible balances are pooled, converted to USDT and credited pro rata within 30 calendar days after withdrawals close; tokens with no market stay as untradable assets with zero display value.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/64964052946457-Tokens-Delisting-on-December-10-2026](https://support.coins.ph/hc/en-us/articles/64964052946457-Tokens-Delisting-on-December-10-2026)
+- **The page says:** “After reviewing the 23 tokens listed below, Coins.ph has decided on delisting the said assets as it is no longer able to adhere to our listing standards.” / “Deposits for all 23 tokens will be suspended across all Coins.ph channels at 3 PM (PHT).” / “Withdrawals will close for all 23 tokens.” / “we will pool the convertible balances of the delisted tokens, convert them to USDT and credit the proceeds to holders pro rata within 30 calendar days.” / “Small balances, or balances of tokens with no market, stay in your account as untradable assets with zero display value. They are not written off.” / “Schedule December 3, 2026 at 3:00 PM PHT Deposits for all 23 tokens will be suspended across all Coins.ph channels at 3 PM (PHT).” / “December 10, 2026 at 3:00 PM PHT Convert - Sell will be suspended for all 23 tokens.” / “December 17, 2026 at 3:00 PM PHT Withdrawals will close for all 23 tokens.”
+- **Checked:** 2026-12-17
+
+### Last month's delisting: 76 tokens, most kept as untradable
+
+In the December 2026 delisting round, 76 tokens were delisted and withdrawals closed December 8, 2026 at 11:59 PM PHT. Only 20 tokens had a market: balances were pooled, converted to USDT and credited pro rata by December 11, 2026. The other 52 had no market and stay in your account as untradable assets with zero display value — still yours, not written off.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/65209854853529-Delisted-Tokens-Withdrawal-Closure-and-USDT-Auto-Conversion](https://support.coins.ph/hc/en-us/articles/65209854853529-Delisted-Tokens-Withdrawal-Closure-and-USDT-Auto-Conversion)
+- **The page says:** “76 tokens have been delisted from Coins.ph and can no longer be traded or deposited. Withdrawals closed on December 8, 2026 at 11:59 PM PHT.” / “Converted to USDT (20 tokens): Remaining balances were pooled with other users' balances, converted to USDT, and credited to each user pro rata by December 11, 2026.” / “No market, kept as untradable (52 tokens): There is no market to convert these into. The balance stays in your account as an untradable asset with zero display value. It still belongs to you and has not been removed.” / “There is no fixed conversion ratio. When will I receive the USDT? Crediting started on December 9, 2026 and will be completed by December 11, 2026.”
+- **Checked:** 2026-12-17
+
+### QR Ph: the national QR standard on Coins.ph
+
+QR Ph is the Philippines' national QR code standard, regulated by the Bangko Sentral ng Pilipinas under Circular 1055 and built on the EMV framework. On Coins.ph it pays merchants in real time with ₱0 transaction fees; your account must be at least ID and Selfie Verified with a verified mobile number linked. Merchant payments and transfers count toward your withdrawal limits.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/900007764703-What-is-QR-Ph](https://support.coins.ph/hc/en-us/articles/900007764703-What-is-QR-Ph)
+- **The page says:** “QR Ph is the Philippines' national QR code standard regulated by the Bangko Sentral ng Pilipinas (BSP) under Circular 1055 and approved by the Philippine Payments Management, Inc. (PPMI). Built on the secure Europay-Mastercard-VISA (EMV) framework” / “Merchant payments process in real-time with ₱0 transaction fees.” / “Identity Verification: Your Coins.ph account must be at least ID and Selfie Verified. Verified Mobile Number: A verified mobile number must be linked to your account.” / “Withdrawal Limits: Outgoing merchant payments and transfers count toward your daily, monthly, and annual cash-out/withdrawal limits.”
+- **Checked:** 2026-12-17
+
+### Coins.ph sets a minimum deposit per token
+
+Coins.ph sets a minimum deposit amount for each token, tailored to its network. Deposit less than the minimum and the transaction is likely rejected — the tokens may not be credited to your account.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/31483031114649-Does-Coins-ph-have-minimum-deposit-requirements-for-cryptocurrencies](https://support.coins.ph/hc/en-us/articles/31483031114649-Does-Coins-ph-have-minimum-deposit-requirements-for-cryptocurrencies)
+- **The page says:** “Coins.ph sets minimum deposit amounts for each token to ensure successful transactions. Failing to meet these requirements will result in the tokens not being credited to your account.” / “Your transaction will likely be rejected, and funds may not be credited to your Coins account.”
+- **Checked:** 2026-12-17
+
+### GCash → Coins.ph cash-in: daily caps, 24-hour wait
+
+GCash cash-outs into Coins.ph count against both sides' limits: your GCash cash-out limit and your Coins.ph daily cash-in limit (which varies by verification level). Exceed the daily limit and the transaction is automatically declined — wait for the limits to refresh or upgrade your verification. If you need to move more than PHP 50,000, Coins.ph suggests splitting it into multiple transactions across the day.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/43750765284249-Understanding-GCash-Cash-Out-Limits-to-Coins-ph](https://support.coins.ph/hc/en-us/articles/43750765284249-Understanding-GCash-Cash-Out-Limits-to-Coins-ph)
+- **The page says:** “Your total cash in transactions within a 24-hour period must not exceed your account's daily limit. This limit varies based on your account verification level.” / “Transactions exceeding your daily limit will be automatically declined. You will need to wait for 24 hours for your limits to refresh or upgrade your verification level.” / “If you need to transfer more than PHP 50,000, consider breaking it down into multiple transactions throughout the day.”
+- **Checked:** 2026-12-17
+
+### PHPC lives on Polygon and Ronin
+
+Coins.ph's peso-pegged stablecoin PHPC is issued on two networks: Polygon and Ronin. When moving PHPC to an external wallet, pick the network the receiver supports — same network discipline as every other token.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/41675964078105-What-networks-is-PHPC-available-on](https://support.coins.ph/hc/en-us/articles/41675964078105-What-networks-is-PHPC-available-on)
+- **The page says:** “PHPC is issued on the Polygon Blockchain and the Ronin Network.”
+- **Checked:** 2026-12-17
 
 Questions and corrections: [join the channel](https://t.me/usdt_ph_guide)
