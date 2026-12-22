@@ -1,6 +1,6 @@
 # USDT in the Philippines: networks, fees and scam signs, checked against official pages
 
-Each fact below quotes the official page it comes from: Tether, the Tron developer docs and the Coins.ph help center. Latest check: 2026-12-17. Pages change, so open the source before you rely on a fact.
+Each fact below quotes the official page it comes from: Tether, the Tron developer docs and the Coins.ph help center. Latest check: 2026-12-18. Pages change, so open the source before you rely on a fact.
 
 No signals, no price calls, no investment advice. We never DM first and never ask for your seed phrase or login code: anyone who does is a scammer.
 
@@ -9,7 +9,7 @@ No signals, no price calls, no investment advice. We never DM first and never as
 - Each fact below is checked four ways before it is published: the official page it comes from, the page's own words quoted verbatim, the date we read it, and whether the send is reversible on the chain.
 - Contract addresses and address formats are quoted from Tether's and Tron's own documentation; open the source before you send.
 
-New checks and scam alerts in our Telegram channel: [USDT Philippines Guide](https://t.me/usdt_ph_guide)
+New checks and scam alerts in our Telegram channel: [USDT Philippines Guide](https://t.me/+tFb0MBrZglk1ZTBl)
 
 ## What the official pages say
 
@@ -282,4 +282,52 @@ Coins.ph's help center lists support hours of 7am - 9pm, Mondays to Sundays, wit
 - **The page says:** “Reach out to us 7am - 9pm, Mondays to Sundays Globe \| +63 9171186340 Smart \| +63 9190626078 Landline \| (02) 88226467 Betur Inc and DCPay Philippines Inc, are regulated by the Bangko Sentral ng Pilipinas (BSP)”
 - **Checked:** 2026-12-17
 
-Questions and corrections: [join the channel](https://t.me/usdt_ph_guide)
+### Polygon withdrawals: 800 block confirmations
+
+Coins.ph Help Center: withdrawing cryptocurrency from Coins.ph via the Polygon network generally requires a minimum of 800 block confirmations — the number of blocks added after your transaction is included in a block — to make it secure and less susceptible to double spending or network reorganization.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/43750653592473-Understanding-Block-Confirmations-for-Polygon-Withdrawals-on-Coins-ph](https://support.coins.ph/hc/en-us/articles/43750653592473-Understanding-Block-Confirmations-for-Polygon-Withdrawals-on-Coins-ph)
+- **The page says:** “For withdrawals to the Polygon network, a minimum of 800 block confirmations is generally required. This number ensures that your transaction is secure and less susceptible to potential issues such as double spending or network reorganization.” / “Block confirmations are the number of blocks added to the blockchain after your transaction has been included in a block.”
+- **Checked:** 2026-12-18
+
+### XRP withdrawals: 1 block confirmation
+
+Coins.ph Help Center: XRP withdrawals from Coins.ph to an external wallet need only 1 block confirmation — once the transaction receives a single confirmation on the XRP ledger it is considered secure and reflects in the recipient's wallet shortly thereafter.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/43750699556121-Understanding-Block-Confirmations-for-XRP-Withdrawals-on-Coins-ph](https://support.coins.ph/hc/en-us/articles/43750699556121-Understanding-Block-Confirmations-for-XRP-Withdrawals-on-Coins-ph)
+- **The page says:** “For withdrawals made from Coins.ph to an external wallet on the XRP network, only 1 block confirmation is required. This means that once your transaction receives a single confirmation on the XRP ledger, it is considered secure and will reflect in the recipient's wallet shortly thereafter.”
+- **Checked:** 2026-12-18
+
+### Per-token withdrawal minimums and maximums
+
+Coins.ph Help Center publishes per-token minimum and maximum crypto withdrawal amounts that change with market prices: USDT on TRX 20 to 1,000,000; USDT on ETH 10 to 500,000; USDT on BSC 10 to 300,000; BTC on BTC 0.0005 to 5; ETH on ETH 0.008 to 50; XRP on XRP 10 to 100,000.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/50741108603929-Is-there-a-minimum-maximum-amount-for-crypto-withdrawals](https://support.coins.ph/hc/en-us/articles/50741108603929-Is-there-a-minimum-maximum-amount-for-crypto-withdrawals)
+- **The page says:** “Token Name Token Full Name Network Name Min Withdrawal Amount Max Withdrawal Amount” / “USDT USD Tether TRX 20 1,000,000” / “USDT USD Tether ETH 10 500,000” / “USDT Tether BSC 10 300,000” / “BTC Bitcoin BTC 0.0005 5” / “ETH Ethereum ETH 0.008 50” / “XRP Ripple XRP 10 100,000” / “Since cryptocurrency prices change frequently, the minimum and maximum amounts you can withdraw will depend on which coin you're using and which network you choose. These limits are adjusted regularly to account for market price movements and network-specific requirements, and to ensure smooth transactions.”
+- **Checked:** 2026-12-18
+
+### Deposits: match the network or lose the funds
+
+Coins.ph Help Center, How to deposit cryptocurrency: pick the network that matches the withdrawal network — "otherwise your funds will be lost" — and the official checklist is to double-check wallet addresses, verify network compatibility, start with a small test amount, and make sure you have sufficient network fees. Sending to an incorrect address may result in permanent loss.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/26036127886873-How-to-deposit-cryptocurrency-to-your-Coins-ph-account](https://support.coins.ph/hc/en-us/articles/26036127886873-How-to-deposit-cryptocurrency-to-your-Coins-ph-account)
+- **The page says:** “Kindly make sure that the network you choose to deposit matches the withdrawal network, otherwise your funds will be lost.” / “Double-check wallet addresses Verify network compatibility Start with a small test amount Ensure sufficient network fees” / “Sending cryptocurrency to an incorrect address may result in permanent loss of those funds. Always double-check addresses before confirming transactions.”
+- **Checked:** 2026-12-18
+
+### BSP Circular 1108: crypto trading needs ID + Selfie verification
+
+Coins.ph Help Center: in accordance with BSP Circular 1108 (Virtual Asset Service Providers), Coins.ph customers intending to use cryptocurrencies are required to be at least ID and Selfie Verified. All virtual asset transactions are deemed final and irreversible, cross-chain deposits are not supported, and funds sent to an erroneous Coins.ph address or destination tag are pursued by the Coins.ph team only on a best-effort basis.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/900007102703-How-can-I-resolve-issues-regarding-my-Virtual-Assets](https://support.coins.ph/hc/en-us/articles/900007102703-How-can-I-resolve-issues-regarding-my-Virtual-Assets)
+- **The page says:** “In accordance with BSP Circular 1108 (Virtual Asset Service Providers), Coins.ph customers intending to use cryptocurrencies are required to be at least ID and Selfie Verified.” / “All virtual asset transactions are deemed final and irreversible.” / “cross-chain deposits are not supported by our platform” / “If a customer sends funds to an erroneous Coins.ph address or destination tag, we recommend reaching out to us immediately, and the Coins.ph team will help with recovery under a best-effort basis.” / “All incoming transfers to Coins.ph accounts are credited to customers' wallet addresses if it has a valid transaction hash and if it has reached the required number of confirmations.”
+- **Checked:** 2026-12-18
+
+### Raising your limits: verification steps and the 3-day wait
+
+Coins.ph Help Center, How to increase daily transaction limits: complete Identity Verification (ID & selfie plus facial recognition) or Enhanced Verification (financial documents) from the app's User icon; processing Basic, Identity or Enhanced verification may take up to 3 days. Basic accounts have a cap of P5,000 buy/sell/conversions and no withdrawals. Daily limits refresh 24 hours after a transaction is made.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/201305154-How-to-increase-daily-transaction-limits](https://support.coins.ph/hc/en-us/articles/201305154-How-to-increase-daily-transaction-limits)
+- **The page says:** “Please note that it may take up to 3 days for our team to process your Basic, Identity or Enhanced verification.” / “You must complete your basic information and selfie. Account features are limited including minimum deposit limits and have a cap of P5,000 buy/sell/conversions. No withdrawals are available for basic accounts.” / “To reach this level, you must complete ID & Selfie verification. To complete the verification, make sure to submit from our list of acceptable IDs, and complete the Facial Recognition steps.” / “Daily limits refresh 24 hours after a transaction is made, while monthly and annual limits refresh based on specific time frames relative to previous transactions.”
+- **Checked:** 2026-12-18
+
+Questions and corrections: [join the channel](https://t.me/+tFb0MBrZglk1ZTBl)
