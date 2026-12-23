@@ -298,6 +298,14 @@ Coins.ph Help Center: XRP withdrawals from Coins.ph to an external wallet need o
 - **The page says:** “For withdrawals made from Coins.ph to an external wallet on the XRP network, only 1 block confirmation is required. This means that once your transaction receives a single confirmation on the XRP ledger, it is considered secure and will reflect in the recipient's wallet shortly thereafter.”
 - **Checked:** 2026-12-18
 
+### Per-token withdrawal minimums and maximums
+
+Coins.ph Help Center: per-token minimum and maximum withdrawal amounts depend on the coin and network, and are adjusted regularly. The article's own table was removed in favour of the Fee Rates page (JavaScript-rendered), so the old per-token figures could no longer be verified from the static page.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/50741108603929-Is-there-a-minimum-maximum-amount-for-crypto-withdrawals](https://support.coins.ph/hc/en-us/articles/50741108603929-Is-there-a-minimum-maximum-amount-for-crypto-withdrawals)
+- **The page says:** “Since cryptocurrency prices change frequently, the minimum and maximum amounts you can withdraw will depend on which coin you're using and which network you choose.” / “Please see the complete list of Minimum and Maximum Withdrawal amount on our Fee Rates page.” / “Sending tokens through unsupported networks may result in permanent loss”
+- **Checked:** 2026-12-23
+
 ### Deposits: match the network or lose the funds
 
 Coins.ph Help Center, How to deposit cryptocurrency: pick the network that matches the withdrawal network — "otherwise your funds will be lost" — and the official checklist is to double-check wallet addresses, verify network compatibility, start with a small test amount, and make sure you have sufficient network fees. Sending to an incorrect address may result in permanent loss.
@@ -393,9 +401,5 @@ TRON's official security guide collects the practical rules that protect users f
 - **Official page:** [https://developers.tron.network/docs/tron-network-security-and-scam-prevention-guide](https://developers.tron.network/docs/tron-network-security-and-scam-prevention-guide)
 - **The page says:** “This guide collects the practical rules and patterns that protect users from the most common loss scenarios: stolen private keys, phishing-induced signing of malicious transactions, fake tokens, and social-engineering scams.” / “A confirmed transaction is final. Lost funds are typically unrecoverable; there is no chargeback, no fraud-protection layer.” / “Anyone with the keys can move your funds — including a phisher who tricked you into pasting your seed phrase into a fake site.” / “Avoid unverified third-party builds — a malicious wallet binary can exfiltrate your keys the first time you import them.” / “Verify the device's display when signing — the recipient and amount shown on the device's screen are the ground truth, not what the host computer shows.” / “Generate a fresh seed phrase on the device itself; never accept a pre-printed seed card.”
 - **Checked:** 2026-12-23
-
-## No longer true
-
-- **Per-token withdrawal minimums and maximums:** Coins.ph Help Center's per-token minimum/maximum withdrawal table was removed; the article now points to the Fee Rates page (JavaScript-rendered). The published post was updated accordingly. ([source](https://support.coins.ph/hc/en-us/articles/50741108603929-Is-there-a-minimum-maximum-amount-for-crypto-withdrawals), checked 2026-12-23)
 
 Questions and corrections: [join the channel](https://t.me/+tFb0MBrZglk1ZTBl)
