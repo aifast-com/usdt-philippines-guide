@@ -1,6 +1,6 @@
 # USDT in the Philippines: networks, fees and scam signs, checked against official pages
 
-Each fact below quotes the official page it comes from: Tether, the Tron developer docs and the Coins.ph help center. Latest check: 2026-12-18. Pages change, so open the source before you rely on a fact.
+Each fact below quotes the official page it comes from: Tether, the Tron developer docs and the Coins.ph help center. Latest check: 2026-12-23. Pages change, so open the source before you rely on a fact.
 
 No signals, no price calls, no investment advice. We never DM first and never ask for your seed phrase or login code: anyone who does is a scammer.
 
@@ -298,14 +298,6 @@ Coins.ph Help Center: XRP withdrawals from Coins.ph to an external wallet need o
 - **The page says:** “For withdrawals made from Coins.ph to an external wallet on the XRP network, only 1 block confirmation is required. This means that once your transaction receives a single confirmation on the XRP ledger, it is considered secure and will reflect in the recipient's wallet shortly thereafter.”
 - **Checked:** 2026-12-18
 
-### Per-token withdrawal minimums and maximums
-
-Coins.ph Help Center publishes per-token minimum and maximum crypto withdrawal amounts that change with market prices: USDT on TRX 20 to 1,000,000; USDT on ETH 10 to 500,000; USDT on BSC 10 to 300,000; BTC on BTC 0.0005 to 5; ETH on ETH 0.008 to 50; XRP on XRP 10 to 100,000.
-
-- **Official page:** [https://support.coins.ph/hc/en-us/articles/50741108603929-Is-there-a-minimum-maximum-amount-for-crypto-withdrawals](https://support.coins.ph/hc/en-us/articles/50741108603929-Is-there-a-minimum-maximum-amount-for-crypto-withdrawals)
-- **The page says:** “Token Name Token Full Name Network Name Min Withdrawal Amount Max Withdrawal Amount” / “USDT USD Tether TRX 20 1,000,000” / “USDT USD Tether ETH 10 500,000” / “USDT Tether BSC 10 300,000” / “BTC Bitcoin BTC 0.0005 5” / “ETH Ethereum ETH 0.008 50” / “XRP Ripple XRP 10 100,000” / “Since cryptocurrency prices change frequently, the minimum and maximum amounts you can withdraw will depend on which coin you're using and which network you choose. These limits are adjusted regularly to account for market price movements and network-specific requirements, and to ensure smooth transactions.”
-- **Checked:** 2026-12-18
-
 ### Deposits: match the network or lose the funds
 
 Coins.ph Help Center, How to deposit cryptocurrency: pick the network that matches the withdrawal network — "otherwise your funds will be lost" — and the official checklist is to double-check wallet addresses, verify network compatibility, start with a small test amount, and make sure you have sufficient network fees. Sending to an incorrect address may result in permanent loss.
@@ -329,5 +321,81 @@ Coins.ph Help Center, How to increase daily transaction limits: complete Identit
 - **Official page:** [https://support.coins.ph/hc/en-us/articles/201305154-How-to-increase-daily-transaction-limits](https://support.coins.ph/hc/en-us/articles/201305154-How-to-increase-daily-transaction-limits)
 - **The page says:** “Please note that it may take up to 3 days for our team to process your Basic, Identity or Enhanced verification.” / “You must complete your basic information and selfie. Account features are limited including minimum deposit limits and have a cap of P5,000 buy/sell/conversions. No withdrawals are available for basic accounts.” / “To reach this level, you must complete ID & Selfie verification. To complete the verification, make sure to submit from our list of acceptable IDs, and complete the Facial Recognition steps.” / “Daily limits refresh 24 hours after a transaction is made, while monthly and annual limits refresh based on specific time frames relative to previous transactions.”
 - **Checked:** 2026-12-18
+
+### Coins.ph Convert: zero trading fees, a spread instead
+
+Coins.ph's Convert feature lets you buy and sell cryptocurrencies without incurring any trading fees. The cost lives in the rates: the buy rate applies when converting PHP to cryptocurrency, while the sell rate applies when converting cryptocurrency back to PHP. The spread is the difference between buy and sell rates, influenced by: market supply and demand, price volatility. No transaction fee does not mean one rate everywhere.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/43465447199641-Understanding-Coins-ph-Conversion-Fees](https://support.coins.ph/hc/en-us/articles/43465447199641-Understanding-Coins-ph-Conversion-Fees)
+- **The page says:** “The Coins Convert feature allows users to buy and sell cryptocurrencies without incurring any trading fees.” / “While using the Coins Convert feature incurs no transaction fees, users should be aware of the difference between buy rates and sell rates.” / “The buy rate applies when converting PHP to cryptocurrency, while the sell rate applies when converting cryptocurrency back to PHP.” / “The spread is the difference between buy and sell rates, influenced by:”
+- **Checked:** 2026-12-23
+
+### Spot trading fees: tiered by 30-day volume
+
+On Coins.ph's trading marketplace, users are subject to tiered trading fees based on their monthly trading volume — the total value of your trades over a 30-day period. The more you trade, the lower your fees can be. Maker fees apply when you add liquidity to the market (e.g., placing a limit order), while taker fees apply when you remove liquidity (e.g., placing a market order).
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/41637276262553-Trading-Fees-for-Spot-Trade-and-Convert](https://support.coins.ph/hc/en-us/articles/41637276262553-Trading-Fees-for-Spot-Trade-and-Convert)
+- **The page says:** “Spot Trade Fees When using Coins.ph's trading marketplace, users are subject to tiered trading fees based on their monthly trading volume.” / “This is the total value of your trades over a 30-day period.” / “Maker fees apply when you add liquidity to the market (e.g., placing a limit order), while taker fees apply when you remove liquidity (e.g., placing a market order).”
+- **Checked:** 2026-12-23
+
+### External wallet fees go to miners, not to Coins.ph
+
+Network fees are paid to the miners/network to write transactions to the blockchain. The fees only apply when sending funds from your Coins.ph wallet to an external wallet; there are no fees to receive cryptocurrency transfers in your Coins.ph wallet. These fees do not go to Coins.ph. The transaction cost may sometimes increase due to higher than usual network load.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/900003871926-How-much-are-the-fees-to-transfer-funds-to-external-cryptocurrency-wallets](https://support.coins.ph/hc/en-us/articles/900003871926-How-much-are-the-fees-to-transfer-funds-to-external-cryptocurrency-wallets)
+- **The page says:** “Network fees are paid to the miners/network to write transactions to the blockchain.” / “The fees only apply when sending funds from your Coins.ph wallet to an external wallet.” / “There are no fees to receive cryptocurrency transfers in your Coins.ph wallet.” / “These fees do not go to Coins.ph;” / “The transaction cost may sometimes increase due to higher than usual network load.”
+- **Checked:** 2026-12-23
+
+### Travel Rule: every external transfer, whatever the amount
+
+Starting November 19, 2026, Coins.ph will ask for details about your sender or receiver every time you send crypto to, or receive crypto from, another platform, regardless of the amount — to comply with the Travel Rule set by the BSP. The BSP released Circular 1108, series of 2021, which governs how Virtual Asset Service Providers (VASPs) handle cryptocurrency transactions; in December 2023, the BSP issued Memorandum M-2023-042 to expand Circular 1108 and clarify how the Travel Rule applies to VASPs. Deposits stay on hold until the sender's details are verified.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/4403931971225-How-does-the-Travel-Rule-affect-crypto-transfers](https://support.coins.ph/hc/en-us/articles/4403931971225-How-does-the-Travel-Rule-affect-crypto-transfers)
+- **The page says:** “Starting November 19, 2026, Coins.ph will ask for details about your sender or receiver every time you send crypto to, or receive crypto from, another platform, regardless of the amount.” / “This is to comply with the Travel Rule set by the Bangko Sentral ng Pilipinas (BSP), which requires regulated platforms to identify both sides of every crypto transaction.” / “The BSP released Circular 1108, series of 2021, which governs how Virtual Asset Service Providers (VASPs) handle cryptocurrency transactions.” / “In December 2023, the BSP issued Memorandum M-2023-042 to expand Circular 1108 and clarify how the Travel Rule applies to VASPs.” / “Deposits stay on hold until the sender's details are verified.”
+- **Checked:** 2026-12-23
+
+### Sent to the wrong address? Coins.ph cannot reverse it
+
+Once an external wallet transfer is initiated from your account, Coins.ph cannot retrieve or reverse the outbound transfer as the funds were already sent to the blockchain for confirmation, which we have no control over. Their advice: scan the recipient's QR code or copy-paste the recipient wallet address instead of typing it manually. If you feel the transaction is fraudulent or a scam, report it immediately: report@coins.ph, helpline (02) 882-26467 (882-COINS), (+63) 917-118-6340 for Globe subscribers, and (+63) 919-062-6078 for Smart subscribers.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/900006908563-Help-I-sent-crypto-to-the-wrong-wallet-address](https://support.coins.ph/hc/en-us/articles/900006908563-Help-I-sent-crypto-to-the-wrong-wallet-address)
+- **The page says:** “once an external wallet transfer is initiated from your account, we cannot retrieve or reverse the outbound transfer as the funds were already sent to the blockchain for confirmation, which we have no control over” / “we recommend scanning the recipient's QR code or copy-pasting the recipient wallet address instead of typing it manually to avoid typographical errors” / “Email: report@coins.ph” / “Helpline: (02) 882-26467 (882-COINS)” / “(+63) 917-118-6340 for Globe subscribers, and (+63) 919-062-6078 for Smart subscribers”
+- **Checked:** 2026-12-23
+
+### Unsupported smart-contract deposits: recovery is discretionary
+
+Send crypto to your Coins.ph wallet via an unsupported smart contract and recovery is not guaranteed: you may reach out to their team with the transaction hash or a URL link of the transaction, and they will conduct an investigation — but this is only additional support, recovery attempts are at their sole discretion, and they cannot guarantee a successful recovery.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/23118832876057-What-happens-if-I-send-crypto-to-my-Coins-ph-wallet-via-an-unsupported-smart-contract](https://support.coins.ph/hc/en-us/articles/23118832876057-What-happens-if-I-send-crypto-to-my-Coins-ph-wallet-via-an-unsupported-smart-contract)
+- **The page says:** “you may reach out to our team with the details of your transaction - including the transaction hash or a URL link of the transaction, and we will conduct an inter” / “Kindly note that this is only an additional support that we offer and recovery attempts will be at our sole discretion.” / “We cannot guarantee a successful recovery for cases like this.”
+- **Checked:** 2026-12-23
+
+### Recovering unsupported deposits has a price tag
+
+Starting November 13, 2023, Coins.ph provides support for recovering assets sent via unsupported networks, and deposits made with unsupported tokens. The fee table: Sent to Coins' Sending Address 5 USD, Unsupported Token/Network 50 USD (if recoverable). If the recovery attempt is successful, the fees are charged in the token being recovered. All cryptocurrency transactions that pass through the blockchain are normally final and irreversible.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/22957475296281-Are-there-fees-for-unsupported-deposit-recoveries](https://support.coins.ph/hc/en-us/articles/22957475296281-Are-there-fees-for-unsupported-deposit-recoveries)
+- **The page says:** “Starting November 13, 2023, Coins.ph will be providing support to our users attempting to recover assets that were sent via unsupported networks, and deposits made with unsupported tokens.” / “Sent to Coins' Sending Address 5 USD Unsupported Token/Network 50 USD (if recoverable)” / “If the recovery attempt is successful, the fees listed above will be charged in the token being recovered.” / “All cryptocurrency transactions that pass through the blockchain are normally final and irreversible.”
+- **Checked:** 2026-12-23
+
+### Convert to cash: instant, but rates move
+
+Coins.ph's Convert feature offers instant conversions, typically completing transactions within seconds. Three ways to move money: Buy (PHP to cryptocurrency), Sell (cryptocurrency to PHP), Convert (one cryptocurrency for another). The conversion rates fluctuate based on market conditions, so check rates regularly before confirming.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/900003867746-How-do-I-convert-my-cryptocurrency-to-cash-and-vice-versa](https://support.coins.ph/hc/en-us/articles/900003867746-How-do-I-convert-my-cryptocurrency-to-cash-and-vice-versa)
+- **The page says:** “Coins.ph offers instant conversions, typically completing transactions within seconds.” / “Buy Purchase cryptocurrency using Philippine Peso (PHP) Sell Convert cryptocurrency to PHP Convert Exchange one cryptocurrency for another” / “The conversion rates fluctuate based on market conditions, so it's advisable to check rates regularly before making a transaction.”
+- **Checked:** 2026-12-23
+
+### TRON's own security guide: keys, seed phrases, fake wallets
+
+TRON's official security guide collects the practical rules that protect users from the most common loss scenarios: stolen private keys, phishing-induced signing of malicious transactions, fake tokens, and social-engineering scams. Three properties create the threat surface: no undo button (a confirmed transaction is final, no chargeback, no fraud-protection layer), self-custody (anyone with the keys can move your funds — including a phisher who tricked you into pasting your seed phrase into a fake site), and high public liquidity with fast settlement. Their rules: use community-recognized wallets, avoid unverified third-party builds, verify the device's display when signing, and never accept a pre-printed seed card.
+
+- **Official page:** [https://developers.tron.network/docs/tron-network-security-and-scam-prevention-guide](https://developers.tron.network/docs/tron-network-security-and-scam-prevention-guide)
+- **The page says:** “This guide collects the practical rules and patterns that protect users from the most common loss scenarios: stolen private keys, phishing-induced signing of malicious transactions, fake tokens, and social-engineering scams.” / “A confirmed transaction is final. Lost funds are typically unrecoverable; there is no chargeback, no fraud-protection layer.” / “Anyone with the keys can move your funds — including a phisher who tricked you into pasting your seed phrase into a fake site.” / “Avoid unverified third-party builds — a malicious wallet binary can exfiltrate your keys the first time you import them.” / “Verify the device's display when signing — the recipient and amount shown on the device's screen are the ground truth, not what the host computer shows.” / “Generate a fresh seed phrase on the device itself; never accept a pre-printed seed card.”
+- **Checked:** 2026-12-23
+
+## No longer true
+
+- **Per-token withdrawal minimums and maximums:** Coins.ph Help Center's per-token minimum/maximum withdrawal table was removed; the article now points to the Fee Rates page (JavaScript-rendered). The published post was updated accordingly. ([source](https://support.coins.ph/hc/en-us/articles/50741108603929-Is-there-a-minimum-maximum-amount-for-crypto-withdrawals), checked 2026-12-23)
 
 Questions and corrections: [join the channel](https://t.me/+tFb0MBrZglk1ZTBl)
