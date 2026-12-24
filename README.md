@@ -1,6 +1,6 @@
 # USDT in the Philippines: networks, fees and scam signs, checked against official pages
 
-Each fact below quotes the official page it comes from: Tether, the Tron developer docs and the Coins.ph help center. Latest check: 2026-12-23. Pages change, so open the source before you rely on a fact.
+Each fact below quotes the official page it comes from: Tether, the Tron developer docs and the Coins.ph help center. Latest check: 2026-12-24. Pages change, so open the source before you rely on a fact.
 
 No signals, no price calls, no investment advice. We never DM first and never ask for your seed phrase or login code: anyone who does is a scammer.
 
@@ -401,5 +401,61 @@ TRON's official security guide collects the practical rules that protect users f
 - **Official page:** [https://developers.tron.network/docs/tron-network-security-and-scam-prevention-guide](https://developers.tron.network/docs/tron-network-security-and-scam-prevention-guide)
 - **The page says:** “This guide collects the practical rules and patterns that protect users from the most common loss scenarios: stolen private keys, phishing-induced signing of malicious transactions, fake tokens, and social-engineering scams.” / “A confirmed transaction is final. Lost funds are typically unrecoverable; there is no chargeback, no fraud-protection layer.” / “Anyone with the keys can move your funds — including a phisher who tricked you into pasting your seed phrase into a fake site.” / “Avoid unverified third-party builds — a malicious wallet binary can exfiltrate your keys the first time you import them.” / “Verify the device's display when signing — the recipient and amount shown on the device's screen are the ground truth, not what the host computer shows.” / “Generate a fresh seed phrase on the device itself; never accept a pre-printed seed card.”
 - **Checked:** 2026-12-23
+
+### Coins.ph: Asset Vault freezes funds out of wallet activity
+
+Coins.ph support: an Asset Vault lets you temporarily secure funds you do not plan to use anytime soon; once vaulted, those funds are completely restricted from any wallet activities — including trades, conversions and withdrawals — until you release them back into your available balance.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/60596277515545](https://support.coins.ph/hc/en-us/articles/60596277515545)
+- **The page says:** “An Asset Vault lets you temporarily secure funds you do not plan to use anytime soon.” / “Once vaulted, these funds are completely restricted from any wallet activities—including trades, conversions, and withdrawals—until you choose to release them back into your available balance.”
+- **Checked:** 2026-12-24
+
+### Coins.ph: Security Lock freezes account actions
+
+Coins.ph support: once the Security Lock is activated it immediately freezes the account — it logs out your account from all devices (Terminate Sessions), prevents creation of new Cash Outs, Transfers and Crypto Withdrawals, cancels all open orders on Spot Trade, and blocks changes to password, contact info or linked devices.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/56472016882201](https://support.coins.ph/hc/en-us/articles/56472016882201)
+- **The page says:** “Once activated, it immediately freezes your account” / “Terminate Sessions: Log out your account from all devices” / “Disable Transactions: Prevent creation of new Cash Outs, Transfers, and Crypto Withdrawals” / “Cancel Open Orders: Cancel all open orders on Spot Trade” / “Block Account Changes: Block changes to your password, contact info, or linked devices”
+- **Checked:** 2026-12-24
+
+### Coins.ph: BSP-regulated, 18M+ customers
+
+Coins.ph support: the platform is utilized by over 18 million customers and is a licensed Virtual Currency Exchange and Electronic Money Issuer (EMI) regulated by the Bangko Sentral ng Pilipinas (BSP); Coins.ph adheres to strict regulations set forth by the BSP and the Anti-Money Laundering Act (AMLA).
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/360000274842](https://support.coins.ph/hc/en-us/articles/360000274842)
+- **The page says:** “utilized by over 18 million customers” / “a licensed Virtual Currency Exchange and Electronic Money Issuer (EMI) regulated by the Bangko Sentral ng Pilipinas (BSP)” / “Coins.ph adheres to strict regulations set forth by the BSP and the Anti-Money Laundering Act (AMLA)”
+- **Checked:** 2026-12-24
+
+### Coins.ph: crypto deposits need a whitelisted VASP sender
+
+Coins.ph support: crypto deposits are accepted from, and withdrawals sent to, listed platforms only, so the Travel Rule identity check can verify who sent and who received the funds; select the same blockchain network on the sending platform and on your deposit page — if the details do not match, the deposit may fail verification.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/65694918970777](https://support.coins.ph/hc/en-us/articles/65694918970777)
+- **The page says:** “A VASP (virtual asset service provider) is a regulated platform that holds cryptocurrency on behalf of its customers, such as a crypto exchange” / “We accept crypto deposits from, and send crypto withdrawals to, the platforms on the list below, so that we can verify who sent and who received the funds (the Travel Rule)” / “Select the same blockchain network on both the sending platform and your deposit page” / “If the details do not match, the deposit may fail verification”
+- **Checked:** 2026-12-24
+
+### Coins.ph: on-chain transactions are final and costlier
+
+Coins.ph support: on-chain transactions occur directly on a blockchain network; once executed they are permanently recorded on the blockchain, making them immutable and verifiable — and they can incur higher fees compared to off-chain methods.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/41660168232217](https://support.coins.ph/hc/en-us/articles/41660168232217)
+- **The page says:** “On-chain transactions occur directly on a blockchain network” / “Once an on-chain transaction is executed, it is permanently recorded on the blockchain, making it immutable and verifiable” / “on-chain transactions can incur higher fees compared to off-chain methods”
+- **Checked:** 2026-12-24
+
+### Coins.ph: missing deposits — check address and Destination Tag
+
+Coins.ph support: mistakes in the wallet address can result in irreversible transfers; for tokens that require a Destination Tag, the support checklist asks whether the inputted destination tag was correct.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/900007111543](https://support.coins.ph/hc/en-us/articles/900007111543)
+- **The page says:** “Mistakes in the wallet address can result in irreversible transfers” / “If tokens requiring a Destination Tag was transferred to your wallet, was the inputted destination tag correct?”
+- **Checked:** 2026-12-24
+
+### Coins.ph: sending on an unsupported network is usually unrecoverable
+
+Coins.ph support: once a transaction is made on the blockchain it cannot be reversed, and if you send a token through an unsupported network it is typically deemed unrecoverable.
+
+- **Official page:** [https://support.coins.ph/hc/en-us/articles/23118592515737](https://support.coins.ph/hc/en-us/articles/23118592515737)
+- **The page says:** “Once a transaction is made on the blockchain, it cannot be reversed” / “if you send a token through an unsupported network, it is typically deemed unrecoverable”
+- **Checked:** 2026-12-24
 
 Questions and corrections: [join the channel](https://t.me/+tFb0MBrZglk1ZTBl)
